@@ -61,6 +61,7 @@ jobs:
         # 每个套件的完整输出。
         if: failure()
         uses: actions/upload-artifact@v4
+          retention-days: 7
         with:
           name: suite-logs-${{ matrix.os }}-${{ matrix.python }}
           path: suite-logs
